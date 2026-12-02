@@ -30,7 +30,7 @@
 | 原始目录 | `Python/09OpencvExperiments` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonOpencvExperiments`](https://github.com/YuZhangWang/PythonOpencvExperiments) |
-| 配套博客 | [Opencv Experiments](https://yuzhang.wang/project-python-opencv-experiments/) |
+| 配套博客 | [Opencv Experiments](https://yuzhang.wang/306-python-opencv-experiments/) |
 
 ## 目录结构
 
@@ -152,7 +152,7 @@ generate_input_vector(std::string func)
 
 ## 相关文章
 
-- 博客文章：[Opencv Experiments](https://yuzhang.wang/project-python-opencv-experiments/)
+- 博客文章：[Opencv Experiments](https://yuzhang.wang/306-python-opencv-experiments/)
 - GitHub 仓库：[PythonOpencvExperiments](https://github.com/YuZhangWang/PythonOpencvExperiments)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
